@@ -10,7 +10,7 @@ No ADB, root access, server, or additional Home Assistant integration required. 
 
 You'll need an Android TV or Google TV device (Android 8.0 or later) and Home Assistant's [Android TV Remote integration](https://www.home-assistant.io/integrations/androidtv_remote/) set up.
 
-1. Install the release APK on your TV using your preferred sideloading method.
+1. Sideload the APK on your TV. The signed APK will be available under Releases once the first release is published.
 2. Open LaunchRelay from the TV's apps screen.
 3. Select **Add mapping**, pick an installed app, enter an alias (for example, `jellyfin`), and save it.
 4. Select **Test** to make sure the app opens.
@@ -27,7 +27,7 @@ data:
 
 Replace `media_player.my_tv` with your entity ID. You can use the same action in a dashboard button, script or automation.
 
-The aliases are configured independently on each TV. You might use `jellyfin`, `smarttube` and `spotify` on one TV and completely different apps on another. Nothing is hardcoded in the APK.
+The aliases are configured independently on each TV. You might use `jellyfin`, `smarttube` and `spotify` on one TV and completely different apps on another. No app mappings are bundled.
 
 See the [Home Assistant guide](docs/home-assistant.md) for dashboard examples and troubleshooting.
 
@@ -41,7 +41,7 @@ Aliases must start with a lowercase letter and can contain lowercase letters, di
 
 The minimum SDK is 26 (Android 8.0). That is a build requirement, not a guarantee that every TV or remote service version supports custom links.
 
-The development build was tested on a Google TV Streamer with Jellyfin, SmartTube and Twitch. Version 1.0.0 has been installed on a Google TV Streamer and Chromecast with Google TV (HD); full physical acceptance of the permanent build is still in progress. Phone-only apps are not listed by the picker.
+Tested with Jellyfin, SmartTube and Twitch on a Google TV Streamer. Version 1.0.0 is also installed on a Chromecast with Google TV (HD), but launch testing on that device is not complete. Apps without a TV launcher activity won't appear in the picker.
 
 ## Building
 
@@ -51,4 +51,4 @@ See [building from source](docs/build.md) for the toolchain, tests and signing n
 
 There is no listening port or background service. Any local application able to invoke LaunchRelay can request one of your enabled aliases, so don't treat the URL as a password or an authenticated command. The app does not accept remote changes to mappings.
 
-[Security details](docs/security.md) Â· [Changelog](CHANGELOG.md)
+[Security details](docs/security.md) | [Changelog](CHANGELOG.md)
