@@ -6,6 +6,16 @@ The Android TV Remote integration works well for navigation and playback control
 
 No ADB, root access, server, or additional Home Assistant integration required. LaunchRelay doesn't request any Android permissions.
 
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/mappings.png" alt="LaunchRelay with Jellyfin, Live TV and VLC mappings" width="720">
+  <br>
+  <img src="docs/screenshots/add-mapping.png" alt="Adding a Live TV mapping with a custom alias" width="720">
+</p>
+
+LaunchRelay 1.0.0 running on the Android TV emulator (1080p, Android 16).
+
 ## Getting started
 
 You'll need an Android TV or Google TV device (Android 8.0 or later) and Home Assistant's [Android TV Remote integration](https://www.home-assistant.io/integrations/androidtv_remote/) set up.
