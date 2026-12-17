@@ -1,0 +1,15 @@
+.gradle/
+**/build/
+local.properties
+test-classes/
+.idea/
+*.iml
+*.apk
+*.aab
+*.jks
+*.keystore
+*.p12
+*.dpapi
+signing.properties
+artifacts/
+toolchain/

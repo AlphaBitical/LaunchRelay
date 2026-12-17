@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">LaunchRelay</string>
+    <string name="settings_description">Create launch links for your installed TV apps. In Home Assistant, use media_player.play_media with media_content_type: url and the link shown below.</string>
+    <string name="empty_mappings">No launch mappings yet. Select Add mapping to get started.</string>
+    <string name="add_mapping">Add mapping</string>
+    <string name="edit_mapping">Edit</string>
+    <string name="remove_mapping">Remove</string>
+    <string name="test_launch">Test</string>
+    <string name="choose_app">TV application</string>
+    <string name="alias_label">Launch alias</string>
+    <string name="alias_hint">e.g. movies</string>
+    <string name="alias_help">Use 1-32 lowercase letters, digits or hyphens, starting with a letter.</string>
+    <string name="duplicate_alias">This alias is already in use or the mapping limit is reached.</string>
+    <string name="enabled">Enabled</string>
+    <string name="disabled">Disabled</string>
+    <string name="unavailable">App unavailable</string>
+    <string name="no_apps">No compatible TV applications found.</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="save_failed">Could not save the mapping. Try again.</string>
+    <string name="saved_uri">Saved: %1$s</string>
+    <string name="remove_confirmation">Remove the mapping %1$s?</string>
+    <string name="removed">Mapping removed.</string>
+    <string name="launch_requested">Launch requested. Check the foreground app.</string>
+    <string name="launch_unavailable">The mapped application is missing, disabled or cannot be opened.</string>
+    <string name="invalid_request">This launch link is invalid, disabled or not configured on this TV.</string>
+    <string name="close">Close</string>
+</resources>
