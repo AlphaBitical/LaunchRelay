@@ -47,6 +47,14 @@ Build an unsigned release, check alignment with zipalign, sign locally with apks
 apksigner verify --verbose --print-certs launchrelay-1.0.0.apk
 ```
 
+The signed 1.0.0 APK has the following SHA-256 checksum (29,431 bytes):
+
+```text
+434a85758abece54a900a114f6f61785ec59d2dc1de00f7a8e01bf294f8fbc05
+```
+
+Compare the downloaded APK against this value using `sha256sum` on Linux or `Get-FileHash -Algorithm SHA256` in PowerShell.
+
 The release certificate SHA-256 fingerprint is:
 
 ```text

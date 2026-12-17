@@ -6,6 +6,8 @@ The Android TV Remote integration works well for navigation and playback control
 
 No ADB, root access, server, or additional Home Assistant integration required. LaunchRelay doesn't request any Android permissions.
 
+[Download LaunchRelay 1.0.0](https://github.com/AlphaBitical/LaunchRelay/releases/tag/v1.0.0)
+
 ## Screenshots
 
 <p align="center">
@@ -20,7 +22,7 @@ LaunchRelay 1.0.0 running on the Android TV emulator (1080p, Android 16).
 
 You'll need an Android TV or Google TV device (Android 8.0 or later) and Home Assistant's [Android TV Remote integration](https://www.home-assistant.io/integrations/androidtv_remote/) set up.
 
-1. Sideload the APK on your TV. The signed APK will be available under Releases once the first release is published.
+1. Download `launchrelay-1.0.0.apk` from [v1.0.0](https://github.com/AlphaBitical/LaunchRelay/releases/tag/v1.0.0) and sideload it on your TV.
 2. Open LaunchRelay from the TV's apps screen.
 3. Select **Add mapping**, pick an installed app, enter an alias (for example, `jellyfin`), and save it.
 4. Select **Test** to make sure the app opens.
@@ -51,7 +53,7 @@ Aliases must start with a lowercase letter and can contain lowercase letters, di
 
 The minimum SDK is 26 (Android 8.0). That is a build requirement, not a guarantee that every TV or remote service version supports custom links.
 
-Tested with Jellyfin, SmartTube and Twitch on a Google TV Streamer. Version 1.0.0 is also installed on a Chromecast with Google TV (HD), but launch testing on that device is not complete. Apps without a TV launcher activity won't appear in the picker.
+Tested with Jellyfin, SmartTube and Twitch on a Google TV Streamer. The Android 16 TV emulator also successfully opened Jellyfin using a LaunchRelay link. Version 1.0.0 is also installed on a Chromecast with Google TV (HD), but launch testing on that device is not complete. Apps without a TV launcher activity won't appear in the picker.
 
 ## Building
 
@@ -62,3 +64,7 @@ See [building from source](docs/build.md) for the toolchain, tests and signing n
 There is no listening port or background service. Any local application able to invoke LaunchRelay can request one of your enabled aliases, so don't treat the URL as a password or an authenticated command. The app does not accept remote changes to mappings.
 
 [Security details](docs/security.md) | [Changelog](CHANGELOG.md)
+
+## Licence
+
+LaunchRelay's original source code and documentation, including version 1.0.0, are available under the [MIT License](LICENSE). The bundled Gradle wrapper retains its upstream Apache 2.0 licence; see [gradle/wrapper/LICENSE](gradle/wrapper/LICENSE).
